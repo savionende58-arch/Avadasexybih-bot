@@ -1,0 +1,2 @@
+# Avadasexybih-bot
+Not discord 
